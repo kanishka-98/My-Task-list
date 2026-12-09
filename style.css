@@ -1,0 +1,59 @@
+/* General page styling */
+body {
+    font: 18px/1.6 system-ui, sans-serif;
+    margin: 0;
+    color: #17212b;
+    background-color: #ffffff;
+}
+
+/* Main content layout */
+main,
+header,
+footer {
+    max-width: 56rem;
+    margin: auto;
+    padding: 1rem;
+}
+
+/* Input and button styling */
+input,
+button {
+    font: inherit;
+    padding: 0.6rem;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Button cursor */
+button {
+    cursor: pointer;
+}
+
+/* Image styling */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Cards layout */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 240px), 1fr)
+    );
+    gap: 1rem;
+}
+
+/* Individual card styling */
+.card {
+    padding: 1rem;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+}
+
+/* Keyboard focus styling */
+:focus-visible {
+    outline: 3px solid #154c79;
+    outline-offset: 3px;
+}
